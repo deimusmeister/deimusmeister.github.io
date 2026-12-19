@@ -1,0 +1,346 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+
+<head>
+   <!-- Google tag (gtag.js) -->
+   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KSP8F9XHXM"></script>
+   <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+
+      gtag('config', 'G-KSP8F9XHXM');
+   </script>
+
+
+   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <title>Leo's Expeditions Map</title>
+   <link rel="stylesheet" href="./ammap/ammap.css" type="text/css">
+   <script src="./ammap/ammap.js" type="text/javascript"></script>
+   <!-- map file should be included after ammap.js -->
+   <script src="./ammap/maps/js/worldHigh.js" type="text/javascript"></script>
+   <script>
+      var map;
+
+      AmCharts.ready(function () {
+         map = new AmCharts.AmMap();
+
+         var dataProvider = {
+            mapVar: AmCharts.maps.worldHigh,
+            //zoomLevel: 0.5,
+            //zoomLongitude: 10,
+            //zoomLatitude: 52
+         };
+
+         map.areasSettings = {
+            color: "#EDAFB0",
+            unlistedAreasColor: "#FFFFFF",
+            unlistedAreasOutlineColor: "#272C2F",
+            outlineColor: "#272C2F",
+            outlineThickness: 0.5,
+            rollOverOutlineColor: "#272C2F",
+            rollOverColor: "#CC0000",
+            balloonText: "[[title]] visited in [[customData]]"
+         };
+
+         map.creditsPosition = "top-right";
+
+         map.dragMap = false;
+         map.zoomOnDoubleClick = false;
+         map.zoomControl = {
+            zoomControlEnabled: false,
+            panControlEnabled: false,
+            homeButtonEnabled: false
+         };
+
+         dataProvider.areas = [{
+            title: "Armenia",
+            id: "AM",
+            customData: "2025"
+         },
+         {
+            title: "Germany",
+            id: "DE",
+            customData: "2023 (born :) )"
+         },
+         {
+            title: "Austria",
+            id: "AT",
+            customData: "2025"
+         },
+         {
+            title: "Spain",
+            id: "ES",
+            customData: "2024"
+         },
+         {
+            title: "Croatia",
+            id: "HR",
+            customData: "2024"
+         },
+         {
+            title: "Jamaica",
+            id: "JM",
+            customData: "2024"
+         },
+         {
+            title: "Panama",
+            id: "PA",
+            customData: "2024"
+         },
+         {
+            title: "France",
+            id: "FR",
+            customData: "2025"
+         },
+         {
+            title: "Columbia",
+            id: "CO",
+            customData: "2025"
+         },
+         {
+            title: "Dominican Republic",
+            id: "DO",
+            customData: "2025"
+         },
+         {
+            title: "Sint Maarten",
+            id: "SX",
+            customData: "2025"
+         },
+         {
+            title: "Saint Kitts and Nevis",
+            id: "KN",
+            customData: "2025"
+         },
+         {
+            title: "Dominica",
+            id: "DM",
+            customData: "2025"
+         },
+         {
+            title: "Saint Lucia",
+            id: "LC",
+            customData: "2025"
+         },
+         {
+            title: "Barbados",
+            id: "BB",
+            customData: "2025"
+         },
+         ];
+
+         map.dataProvider = dataProvider;
+
+         var legend = {
+            width: 600,
+            backgroundAlpha: 0.5,
+            backgroundColor: "#FFFFFF",
+            borderColor: "#666666",
+            borderAlpha: 1,
+            bottom: 15,
+            left: 15,
+            horizontalGap: 10,
+            data: [{
+               title: "Joined EU before 2004",
+               color: "#3366CC"
+            },
+            {
+               title: "Joined EU at 2004",
+               color: "#FFCC33"
+            },
+            {
+               title: "Joined EU at 2007",
+               color: "#66CC99"
+            }
+            ]
+         };
+
+         //map.addLegend(legend);
+         map.write("mapdiv");
+
+      });
+   </script>
+   <link rel="stylesheet" type="text/css" href="main.css">
+   <link rel="stylesheet" type="text/css" href="links.css">
+   <link rel="stylesheet" type="text/css" href="travel.css">
+</head>
+
+<body>
+   <div style="margin-left:15px; margin-top:15px; margin-bottom:25px">
+      <h1 lang="en" style="" class="main_title">Expeditions Map</h1>
+   </div>
+   <div id="mapdiv"
+      style="width: 99%; background-color:#c4efff; height: 700px; border: 0.5px solid #000; border-radius: 5px; -moz-border-radius: 5px;">
+   </div>
+   <table class="main-table" cellpadding="15">
+      <tbody>
+         <tr>
+            <td>
+               <div lang="en">
+                  <ol class="block-country-city">
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              <!-- 
+                                    <a href="./soon/index.html" class="underline">Armenia</a>:
+                                    </span>
+                                    <a href="./soon/index.html#gagry" class="underline">Gyumri</a>,
+                                    <a href="./soon/index.html#gudauta" class="underline">Yerevan</a>
+                                    -->
+                              Armenia:
+                           </span>
+                           <a href="https://deimusmeister.blogspot.com/2018/08/armenia-gyumri.html"
+                              class="underline">Gyumri</a>,
+                           <a href="https://deimusmeister.blogspot.com/2018/08/armenia-yerevan.html"
+                              class="underline">Yerevan</a>
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              Germany:
+                           </span>
+                           Munich,
+                           Andechs,
+                           Günzburg,
+                           Augsburg,
+                           Berg,
+                           Steinebach,
+                           Schlehdorf,
+                           Wolfratshausen,
+                           Olching,
+                           Oberschweindorf,
+                           Neuschwanstein,
+                           Mannheim,
+                           Schwetzingen,
+                           Heidelberg
+                           Frankfurt am Main,
+
+                           Starnberg,
+                           Garmisch Parterkirchen,
+                           Landshut,
+                           Dingolfing,
+                           Mühldorf
+                        </p>
+                     </li>
+                    <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              France:
+                           </span>
+                           Guadeloupe - Pointe-à-Pitre,
+                           Guadeloupe - Le Gosier,
+                           Martinique - Fort-de-France
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              Austria:
+                           </span>
+                           Villach
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              <a href="https://deimusmeister.blogspot.com/2020/04/croatia.html"
+                                 class="underline">Croatia</a>:
+                           </span>
+                           Dubrovnik,
+                           Ston,
+                           Makarska,
+                           Split,
+                           Trogir,
+                           Sibenic
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              Jamaica:
+                           </span>
+                           Montego Bay
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              Panama:
+                           </span>
+                           Colon,
+                           Panama City
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              Columbia:
+                           </span>
+                           Cartagena,
+                           Santa Marta
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              Dominican Republic:
+                           </span>
+                           La Romana
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              Sint Maarten:
+                           </span>
+                           Phlipsburg,
+                           Maho
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              Saint Kitts and Nevis:
+                           </span>
+                           Basseterre
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              Dominica:
+                           </span>
+                           Roseau
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              Saint Lucia:
+                           </span>
+                           Castries,
+                           Marigot,
+                           Canaries,
+                           Soufriere
+                        </p>
+                     </li>
+                     <li>
+                        <p class="body">
+                           <span class="block-country-city-header">
+                              Barbados:
+                           </span>
+                           Bridgetown
+                        </p>
+                     </li>
+                  </ol>
+                  </ol>
+               </div>
+            </td>
+         </tr>
+      </tbody>
+   </table>
+</body>
+
+</html>
